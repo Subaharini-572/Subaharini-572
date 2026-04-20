@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Subaharini 👋
 
-<!--
-**Subaharini-572/Subaharini-572** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Data Analyst  
+📊 Skilled in SQL, Power BI, Excel  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- Customer Behavior Analysis  
+- Instagram Content Performance Analysis  
+- Apple Retail Sales Analysis  
+
+---
+
+## 🛠️ Skills
+- SQL  
+- Power BI  
+- Excel  
+- Data Visualization  
+- Data Analysis  
+
+---
+
+## 📊 Tools
+- Power BI  
+- Excel  
+- MySQL  
+
+---
+
+## 📫 Contact
+- LinkedIn: www.linkedin.com/in/subaharini-c-7180742a1
+-Email: subaharini572@gmail.com
